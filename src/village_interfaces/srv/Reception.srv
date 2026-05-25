@@ -1,0 +1,5 @@
+string name
+int32 money_request
+---
+bool result
+int32 money_give
